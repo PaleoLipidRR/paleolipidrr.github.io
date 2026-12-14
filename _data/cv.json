@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-20",
-  "source_commit": "5301925",
+  "updated": "2026-12-14",
+  "source_commit": "dda2fd8",
   "stats": {
     "funding": "$326,000",
-    "citations": "159",
+    "citations": "160",
     "hindex": "4",
     "students": "700"
   },
@@ -259,6 +259,32 @@
           "title": "Papers published in refereed journals",
           "entries": [
             {
+              "id": "pub-Rattanasriampaipong2026",
+              "title_html": "TEXAS: A proxy system model for TEX<sub>86</sub> paleothermometry",
+              "place": null,
+              "when": "2026",
+              "roles": [],
+              "notes_html": [],
+              "detail": [],
+              "links": [],
+              "badge": null,
+              "paper": null,
+              "pub": {
+                "key": "Rattanasriampaipong2026",
+                "status": "published",
+                "first_author": true,
+                "authors_short_html": "<b>Rattanasriampaipong, R.</b>, Tierney, J. E., Elling, F. J., Inglis, G. N.",
+                "authors_full_html": "<b>Rattanasriampaipong, R.</b>, Tierney, J. E., Elling, F. J., Inglis, G. N.",
+                "year": "2026",
+                "title_html": "TEXAS: A proxy system model for TEX<sub>86</sub> paleothermometry",
+                "venue_html": "<i>Paleoceanography and Paleoclimatology</i>, 41(12)",
+                "doi": "10.1029/2026pa005459",
+                "abstract": "The paleotemperature proxy TEX<sub>86</sub> (TetraEther indeX of 86 carbons) uses archaeal membrane lipids (isoprenoid glycerol dialkyl glycerol tetraethers; GDGTs) to reconstruct past ocean temperatures. Existing calibration models are empirical relationships between sedimentary GDGT distributions and temperatures, and their extrapolation beyond the calibration range is highly sensitive to functional form. TEX<sub>86</sub> is also influenced by nonthermal factors such as archaeal community structure and nutrient availability. Here we introduce TEXAS (TetraEther indeX of Ammonia oxidizerS), a Bayesian sensor model that maps temperature and nonthermal predictors onto the Scaled Ring Index (Scaled RI), a 0–1 normalized weighted-average ring number of common marine GDGTs. TEXAS is the sensor component of TEXAS-PSM, a proxy system model framework. The model is hierarchical: archaeal culture and mesocosm data constrain the temperature response of Scaled RI as a generalized logistic (sigmoid) curve, which global coretop data refine while adding two nonthermal predictors, archaeal community structure (using GDGT-2/GDGT-3; G23) and nutrient availability (using NO<sub>3</sub><sup>−</sup>). TEXAS reduces spatial biases in coretop reconstructions comparably to BAYSPAR, but through mechanistic predictors rather than spatially varying regression coefficients. Applied to paleoclimate records, TEXAS yields temperatures similar to existing calibrations over glacial–interglacial cycles but cooler temperatures under prescribed low-[NO<sub>3</sub><sup>−</sup>] conditions, both in hothouse climates such as the Paleocene–Eocene Thermal Maximum and in nutrient-limited regions, bringing GDGT-based estimates closer to independent proxies and climate model simulations. TEXAS thus provides a mechanistic framework for GDGT-based temperature reconstruction from the modern ocean to past greenhouse climates that propagates uncertainty from nonthermal effects on archaeal lipid distributions.",
+                "contribution_html": null,
+                "code_url": "https://github.com/PaleoLipidRR/TEXAS"
+              }
+            },
+            {
               "id": "pub-Elling2026",
               "title_html": "Archaeal tetraether lipids as tracers for past marine environmental change",
               "place": null,
@@ -470,32 +496,6 @@
                 "abstract": null,
                 "contribution_html": null,
                 "code_url": null
-              }
-            },
-            {
-              "id": "pub-Rattanasriampaipong2026",
-              "title_html": "TEXAS: A proxy system model for TEX<sub>86</sub> paleothermometry",
-              "place": null,
-              "when": "2026",
-              "roles": [],
-              "notes_html": [],
-              "detail": [],
-              "links": [],
-              "badge": null,
-              "paper": null,
-              "pub": {
-                "key": "Rattanasriampaipong2026",
-                "status": "under-review",
-                "first_author": true,
-                "authors_short_html": "<b>Rattanasriampaipong, R.</b>, Tierney, J. E., Elling, F. J., Inglis, G. N.",
-                "authors_full_html": "<b>Rattanasriampaipong, R.</b>, Tierney, J. E., Elling, F. J., Inglis, G. N.",
-                "year": "2026",
-                "title_html": "TEXAS: A proxy system model for TEX<sub>86</sub> paleothermometry",
-                "venue_html": "<i>ESS Open Archive</i>",
-                "doi": "10.22541/essoar.15002926/v3",
-                "abstract": null,
-                "contribution_html": null,
-                "code_url": "https://github.com/PaleoLipidRR/TEXAS"
               }
             },
             {
