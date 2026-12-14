@@ -7,7 +7,9 @@
   description: A Bayesian sensor model that links archaeal lipids to ocean temperature through an S-curve constrained by cultures, and accounts for archaeal ecology and nutrient stress.
   img: assets/img/projects/texas/thumb.png
   img_alt: "The TEXAS-PSM framework: environment, sensor, archive and observation submodels"
-  status: under-review
-  venue: Submitted to Paleoceanography and Paleoclimatology
+  status: published
+  venue: Paleoceanography and Paleoclimatology
+  year: 2026
+  doi: 10.1029/2026PA005459
   preprint: "https://doi.org/10.22541/essoar.15002926/v3"
-  note: Project page coming with publication.
+  note: Full project page coming soon.
