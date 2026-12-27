@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
-  "source_commit": "dda2fd8",
+  "updated": "2026-12-27",
+  "source_commit": "a0046e8",
   "stats": {
     "funding": "$326,000",
-    "citations": "160",
+    "citations": "166",
     "hindex": "4",
     "students": "700"
   },
@@ -259,6 +259,32 @@
           "title": "Papers published in refereed journals",
           "entries": [
             {
+              "id": "pub-Zhang2026",
+              "title_html": "Enhanced production and methylation of bacterial branched tetraether lipids responding to water content-mediated redox changes in Tibetan Plateau soils from a permafrost region",
+              "place": null,
+              "when": "2026",
+              "roles": [],
+              "notes_html": [],
+              "detail": [],
+              "links": [],
+              "badge": null,
+              "paper": null,
+              "pub": {
+                "key": "Zhang2026",
+                "status": "published",
+                "first_author": false,
+                "authors_short_html": "Zhang, W., …, <b>Rattanasriampaipong, R.</b>, …",
+                "authors_full_html": "Zhang, W., Tang, X., Yao, W., Qian, J., He, W., Zheng, Y., Zhu, Y., <b>Rattanasriampaipong, R.</b>, Chen, Y., Zheng, F., Zhang, C.",
+                "year": "2026",
+                "title_html": "Enhanced production and methylation of bacterial branched tetraether lipids responding to water content-mediated redox changes in Tibetan Plateau soils from a permafrost region",
+                "venue_html": "<i>Biogeosciences</i>, 23(24)",
+                "doi": "10.5194/bg-23-9183-2026",
+                "abstract": "Branched glycerol dialkyl glycerol tetraethers (br-GDGTs) are bacterial membrane lipids widely used as biomarkers for terrestrial and marine paleoenvironmental reconstruction. Sparsely branched and overly branched GDGTs (sb- and ob-GDGTs) are predominantly detected in anaerobic environments and have been proposed as redox proxies in marine settings. However, their distributions, environmental controls, and biological sources in terrestrial environments remain poorly understood. Here, we investigated the distributions of sb-, br-, and ob-GDGTs, together with bacterial community composition in two active-layer soil profiles in a permafrost region of the Tibetan Plateau. Our results demonstrate that elevated soil water content (SWC) influences sb/br/ob-GDGT composition by creating anaerobic conditions that promote the production of methylations. Co-occurrence network analyses revealed strong positive correlations between the relative abundances of sb/br/ob-GDGTs and anaerobic bacterial communities, including taxa affiliated with Proteobacteria, Caldithrix, Nitrospirae, Spirochaetes and Chloroflexi. These findings suggest that oxygen-limited conditions may reshape sb/br/ob-GDGT-producing bacterial communities in permafrost soils, thereby promoting the accumulation of sb/br/ob-GDGTs. Furthermore, we demonstrate that the methylation index of ob- and br-GDGTs (MI<sub>ob/br</sub>) serves as a sensitive indicator for soil redox dynamics and may be applied to reconstruct paleohydrological variability, thereby aiding assessments of permafrost carbon-cycle feedbacks to climate warming.",
+                "contribution_html": null,
+                "code_url": null
+              }
+            },
+            {
               "id": "pub-Rattanasriampaipong2026",
               "title_html": "TEXAS: A proxy system model for TEX<sub>86</sub> paleothermometry",
               "place": null,
@@ -472,32 +498,6 @@
           "id": "under-review",
           "title": "Manuscript(s) submitted, under review, under revision, preprint and/or in-press",
           "entries": [
-            {
-              "id": "pub-WanZhang_submitted",
-              "title_html": "Enhanced production and methylation of branched GDGTs responding to water content-mediated redox changes in Tibetan Plateau permafrost soils",
-              "place": null,
-              "when": "2026",
-              "roles": [],
-              "notes_html": [],
-              "detail": [],
-              "links": [],
-              "badge": null,
-              "paper": null,
-              "pub": {
-                "key": "WanZhang_submitted",
-                "status": "under-review",
-                "first_author": false,
-                "authors_short_html": "Zhang, W., …, <b>Rattanasriampaipong, R.</b>, …",
-                "authors_full_html": "Zhang, W., Tang, X., Yao, W., Qian, J., He, W., Zheng, Y., Zhu, Y., <b>Rattanasriampaipong, R.</b>, Chen, Y., Zheng, F., Zhang, C.",
-                "year": "2026",
-                "title_html": "Enhanced production and methylation of branched GDGTs responding to water content-mediated redox changes in Tibetan Plateau permafrost soils",
-                "venue_html": "<i>EGUsphere [preprint]</i>",
-                "doi": "10.5194/egusphere-2026-3837",
-                "abstract": null,
-                "contribution_html": null,
-                "code_url": null
-              }
-            },
             {
               "id": "pub-Rattanasriampaipong2024preprint",
               "title_html": "Methylation index of Overly Branched tetraether lipids (MOB): a proxy for deep ocean (de)oxygenation?",
